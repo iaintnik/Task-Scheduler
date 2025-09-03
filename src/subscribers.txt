@@ -1,0 +1,3 @@
+[
+    "nitish@gmail.com"
+]
